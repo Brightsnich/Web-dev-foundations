@@ -11,4 +11,4 @@ function setThemeAccent(color) {
   console.log(`Theme accent updated to ${color}`);
 }
 
-setThemeAccent("#38bdf8");
+setThemeAccent("#f83865");
