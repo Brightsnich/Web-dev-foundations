@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bright Dev | Task Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app-card">
+    <header class="app-header">
+      <h1>Bright Dev Task Tracker</h1>
+      <p id="task-count">0 tasks remaining</p>
+    </header>
+
+    <form id="task-form" class="task-form">
+      <input type="text" id="task-input" placeholder="Add a new dev task..." required>
+      <button type="submit" class="btn">Add</button>
+    </form>
+
+    <ul id="task-list" class="task-list"></ul>
+  </main>
+</body>
+</html>
